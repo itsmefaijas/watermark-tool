@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Watermark Tool — protect your photos in bulk</title>
+<meta name="description" content="Add your name or logo as a watermark to many photos at once. Choose position, size, opacity, angle or a tiled pattern, preview, and download a ZIP. Works offline in your browser.">
+<link rel="stylesheet" href="styles.css"></head>
+<body>
+<header class="top"><h1>Watermark Tool</h1><p>Your name or logo on every photo, in one go</p></header>
+<main>
+<section class="card">
+  <label class="drop" id="drop">Choose or drop photos<input id="files" type="file" accept="image/*" multiple hidden></label>
+  <div class="thumbs" id="thumbs"></div>
+  <canvas id="prev" width="800" height="500" aria-label="Preview"></canvas>
+</section>
+<section class="card">
+  <div class="row">
+    <label class="field">Watermark<select id="type"><option value="text">Text</option><option value="logo">Logo image</option></select></label>
+    <label class="field">Text<input id="text" value="© Sample Garage"></label>
+    <label class="field">Logo (PNG with transparency works best)<input id="logo" type="file" accept="image/*"></label>
+    <label class="field">Colour<input id="color" type="color" value="#ffffff"></label>
+  </div>
+  <div class="row">
+    <label class="field">Size <output id="sizeOut">25</output>% of width<input id="size" type="range" min="5" max="80" value="25"></label>
+    <label class="field">Opacity<input id="opacity" type="range" min="0.1" max="1" step="0.05" value="0.6"></label>
+    <label class="field">Angle<input id="angle" type="range" min="-90" max="90" value="0"></label>
+    <label class="field">Margin<input id="margin" type="range" min="0" max="15" value="3"></label>
+    <label class="field"><span><input id="tile" type="checkbox"> Tile across the photo</span></label>
+    <label class="field"><span><input id="shadow" type="checkbox" checked> Soft shadow</span></label>
+    <div class="field">Position<div class="pos" id="pos"></div></div>
+  </div>
+  <div class="row"><button class="primary" id="zip" type="button" disabled>Download all (ZIP)</button><button id="one" type="button" disabled>Download this one</button><span class="note" id="status"></span></div>
+</section>
+</main>
+<footer class="note">Built by Faijas Thacharakkal · <a href="https://github.com/itsmefaijas/watermark-tool">Source on GitHub</a> · MIT</footer>
+<script src="zip.js"></script><script src="mark.js"></script><script src="app.js"></script>
+</body></html>

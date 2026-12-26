@@ -1,0 +1,1 @@
+{ "name": "watermark-tool", "version": "1.0.0", "private": true, "description": "Batch text/logo watermark tool for photos with tiling and ZIP export", "scripts": { "test": "node --test" }, "author": "Faijas Thacharakkal", "license": "MIT" }
