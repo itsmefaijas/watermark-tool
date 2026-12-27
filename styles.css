@@ -97,3 +97,6 @@ footer a{color:var(--blue);font-weight:600}
 canvas#prev{max-width:100%;max-height:28rem;border-radius:.5rem;display:block;margin:.6rem auto;box-shadow:0 1px 8px rgba(0,0,0,.2)}
 .pos{display:grid;grid-template-columns:repeat(3,2.2rem);gap:3px}.pos button{height:2.2rem;padding:0}.pos button[aria-pressed=true]{background:#1E9FE6;color:#fff}
 .thumbs{display:flex;flex-wrap:wrap;gap:.4rem}.thumbs button{padding:0;border:2px solid transparent;border-radius:.3rem;background:none}.thumbs button[aria-current=true]{border-color:#1E9FE6}.thumbs img{width:4rem;height:4rem;object-fit:cover;border-radius:.2rem;display:block}
+
+/* v3 features */
+input[type=color]:disabled{opacity:.4}
